@@ -37,13 +37,14 @@ footer{text-align:center;padding:20px;background:#111;color:#aaa;border-top:4px 
 <button class="cat active" onclick="f('all',this)">سب کچھ</button>
 <button class="cat" onclick="f('wire',this)">تار</button>
 <button class="cat" onclick="f('kit',this)">کٹ - DB Box</button>
+<button class="cat" onclick="f('meter',this)">میٹر</button>
 <button class="cat" onclick="f('breaker',this)">بریکری MCCB RCCB</button>
 <button class="cat" onclick="f('light',this)">لائٹ</button>
 <button class="cat" onclick="f('fan',this)">پنکھا</button>
 <button class="cat" onclick="f('pipe',this)">پائپ</button>
 <button class="cat" onclick="f('socket',this)">ساکٹ سوئچ</button>
 </div>
-<h2 id="t">سب سامان - الگ الگ رنگ</h2><div class="grid" id="grid"></div>
+<h2 id="t">سب سامان - نیا ڈیزائن</h2><div class="grid" id="grid"></div>
 <h2>آن لائن آرڈر</h2><div class="order"><div class="white"><form onsubmit="ord(event)"><label>آپ کا نام</label><input id="n" required placeholder="نام"><label>نمبر</label><input id="p" placeholder="03xx"><label>آرڈر</label><textarea id="it" required placeholder="جو چاہیے لکھیں"></textarea><button class="btn" style="margin-top:10px">WhatsApp پر بھیجیں</button></form></div>
 <aside class="info"><h3 style="color:#ffcc00">رابطہ</h3><p>WhatsApp: <a href="https://wa.me/923317457403">+92 331 7457403</a></p><p>SK Electric Store<br>Azim Khan Pull, Charsadda Road</p><p><a href="https://www.google.com/maps/search/?api=1&query=Azim+Khan+Pull+Charsadda+Road">📍 Maps</a></p></aside></div></div>
 <div class="zoom" id="zoomBox"><button class="close" onclick="closeZoom()">✕</button><div><img id="zoomImg" src=""><p id="zoomName" style="color:#ffcc00;font-weight:bold;text-align:center"></p></div></div>
@@ -51,6 +52,14 @@ footer{text-align:center;padding:20px;background:#111;color:#aaa;border-top:4px 
 <script>
 const wa="923317457403";
 const P=[
+{cat:'kit',img:'kit-2.jpg',name:'کٹ 2+2 - کالا چھوٹا',d:'2 پول - سب سے چھوٹا - کالا'},
+{cat:'kit',img:'kit-4.jpg',name:'کٹ 4 Way - پیلا',d:'4 پول - درمیانہ - پیلا'},
+{cat:'kit',img:'kit-8.jpg',name:'کٹ 8+2 - نیلا',d:'10 پول - بڑا - نیلا'},
+{cat:'kit',img:'kit-12.jpg',name:'کٹ 12 Way - سرمئی',d:'12 پول - سب سے بڑا - بلڈنگ والا'},
+{cat:'kit',img:'kit-smart.jpg',name:'Smart DB Box - سفید',d:'سمارٹ ڈی بی - سفید - ڈسپلے والا'},
+{cat:'meter',img:'meter-amp.jpg',name:'ایمپیئر میٹر - کالا',d:'Ampere Meter - کالا - سوئی والا'},
+{cat:'meter',img:'meter-volt.jpg',name:'وولٹ میٹر - نیلا',d:'Volt Meter - نیلا - ڈیجیٹل'},
+{cat:'meter',img:'meter-flag.jpg',name:'فلیگ میٹر - سرخ',d:'Flag Meter - سرخ - kWh والا'},
 {cat:'light',img:'led-white.jpg',name:'LED بلب - سفید',d:'آج کل والا سفید LED'},
 {cat:'light',img:'acdc.jpg',name:'AC DC پینل لائٹ',d:'ایک طرف AC، دوسری طرف DC'},
 {cat:'light',img:'ceiling.jpg',name:'سیلنگ لائٹ - گول',d:'سیلنگ والی گول'},
@@ -74,18 +83,13 @@ const P=[
 {cat:'wire',img:'wire9.jpg',name:'تار 8mm',d:'8mm - مین لائن'},
 {cat:'wire',img:'wire9.jpg',name:'تار 9mm',d:'9mm - مین ہیوی'},
 {cat:'wire',img:'wire9.jpg',name:'تار 10mm',d:'10mm - سب سے موٹا'},
-{cat:'kit',img:'kit.jpg',name:'کٹ 2+2',d:'چھوٹی کٹ - 2+2 DB KIT'},
-{cat:'kit',img:'kit.jpg',name:'کٹ 4 Way',d:'گھر کے لیے'},
-{cat:'kit',img:'kit.jpg',name:'کٹ 8+2',d:'درمیانی کٹ'},
-{cat:'kit',img:'kit.jpg',name:'کٹ 12 Way',d:'بلڈنگ کے لیے'},
-{cat:'kit',img:'kit.jpg',name:'Smart DB Box',d:'سمارٹ ڈی بی'},
 {cat:'fan',img:'fan-brown.jpg',name:'سیلنگ پنکھا - بھورا',d:'56 انچ - بھورا'},
 {cat:'fan',img:'fan-white.jpg',name:'سیلنگ پنکھا - سفید',d:'56 انچ - سفید'},
 {cat:'fan',img:'bracket-black.jpg',name:'براکٹ پنکھا - کالا',d:'دیوار والا - کالا'},
 {cat:'fan',img:'fan-brown.jpg',name:'ایگزاسٹ پنکھا',d:'کچن کے لیے'},
 ];
 function render(c){const g=document.getElementById('grid');g.innerHTML='';(c==='all'?P:P.filter(x=>x.cat===c)).forEach(p=>{let d=document.createElement('div');d.className='card';d.innerHTML=`<img src="${p.img}" onclick="openZoom('${p.img}','${p.name}')" alt="${p.name}"><div class="card-body"><span class="tag">${p.name}</span><h3>${p.name}</h3><p>${p.d}</p><button class="btn" onclick="ask('${p.name}')">یہ والا چاہیے - WhatsApp کریں</button></div>`;g.appendChild(d)})}
-function f(c,b){document.querySelectorAll('.cat').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('t').textContent={all:'سب سامان - الگ الگ رنگ',wire:'تار',kit:'کٹ - DB Box',breaker:'بریکری MCCB RCCB',light:'لائٹ',fan:'پنکھا',pipe:'پائپ',socket:'ساکٹ سوئچ'}[c];render(c)}
+function f(c,b){document.querySelectorAll('.cat').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('t').textContent={all:'سب سامان - نیا ڈیزائن',wire:'تار',kit:'کٹ - DB Box',meter:'میٹر',breaker:'بریکری MCCB RCCB',light:'لائٹ',fan:'پنکھا',pipe:'پائپ',socket:'ساکٹ سوئچ'}[c];render(c)}
 function openZoom(s,n){document.getElementById('zoomImg').src=s;document.getElementById('zoomName').textContent=n;document.getElementById('zoomBox').classList.add('open')}
 function closeZoom(){document.getElementById('zoomBox').classList.remove('open')}
 function ask(n){window.open(`https://wa.me/${wa}?text=${encodeURIComponent('السلام علیکم، مجھے یہ چاہیے: '+n)}`,'_blank')}
@@ -93,4 +97,6 @@ function ord(e){e.preventDefault();window.open(`https://wa.me/${wa}?text=${encod
 render('all');
 </script>
 </body>
-</html>
+</html>p
+ppl
+pp0
