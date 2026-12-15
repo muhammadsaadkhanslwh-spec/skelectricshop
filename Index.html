@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>SK Saad Khan | سعد خان الیکٹرک</title>
+<style>
+:root{--navy:#102b46;--blue:#174d78;--gold:#f5c542;--ink:#172433;--muted:#667789;--bg:#f4f7fa;--card:#fff;--line:#e1e8ef}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Nastaliq Urdu",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(130deg,#0c2035,#174d78);color:#fff;padding:18px 5%;position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #102b4622}
+.top{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.bolt{width:46px;height:46px;border-radius:14px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:27px;font-weight:bold}
+.brand h1{font-size:21px;margin:0}.brand small{display:block;color:#d9e6f2;font-size:12px}
+button,.btn{border:0;border-radius:10px;padding:10px 15px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.lang{background:#fff;color:var(--navy)}.hero{max-width:1120px;margin:28px auto;padding:0 18px}
+.hero-box{background:linear-gradient(120deg,#102b46,#1b5c8a);color:#fff;border-radius:22px;padding:34px 28px;display:grid;grid-template-columns:1.5fr 1fr;gap:18px;align-items:center;overflow:hidden}
+.hero h2{font-size:clamp(26px,4vw,42px);line-height:1.3;margin:0 0 10px}.hero p{color:#e1edf7;margin:0 0 18px}
+.hero-mark{font-size:90px;text-align:center;color:var(--gold);font-weight:bold;text-shadow:0 8px 25px #0004}
+.gold{background:var(--gold);color:#102b46}.outline{border:1px solid #ffffff88;color:#fff;background:transparent;margin-inline-start:8px}
+.wrap{max-width:1120px;margin:30px auto;padding:0 18px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}.section-head h2{margin:0;font-size:25px;color:var(--navy)}
+.muted{color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 5px 18px #102b4608}
+.product-icon{height:90px;border-radius:12px;background:#edf4fa;display:grid;place-items:center;font-size:43px;margin-bottom:12px}
+.card h3{margin:0 0 4px;color:var(--navy)}.card p{margin:0 0 12px;color:var(--muted);font-size:14px}
+.card .btn{background:var(--navy);color:#fff;width:100%;text-align:center}
+.order{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:block;font-weight:bold;margin:10px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd7e2;border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:95px;resize:vertical}.submit{background:#16834a;color:white;width:100%;margin-top:12px;font-size:16px}
+.info{background:var(--navy);color:#fff;border-radius:16px;padding:22px}.info h3{margin-top:0}.info a{color:var(--gold)}
+footer{margin-top:38px;background:#0b1d30;color:#d5e0e9;padding:24px;text-align:center;font-size:13px}
+@media(max-width:760px){.hero-box{grid-template-columns:1fr}.hero-mark{display:none}.grid{grid-template-columns:repeat(2,1fr)}.order{grid-template-columns:1fr}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.brand h1{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="top">
+ <div class="brand"><div class="bolt">⚡</div><div><h1>SK Saad Khan</h1><small id="tagline">سعد خان الیکٹرک — الیکٹرک سامان</small></div></div>
+ <button class="lang" onclick="toggleLang()" id="langBtn">English</button>
+</div></header>
+<section class="hero"><div class="hero-box">
+ <div>
+  <h2 id="heroTitle">آپ کی ہر الیکٹرک ضرورت، ایک ہی جگہ</h2>
+  <p id="heroText">گھریلو وائرنگ، لینٹر پائپ، سوئچز، تاریں، بریکرز اور دیگر الیکٹرک سامان۔ چارسدہ روڈ، عظیم خان پل، پشاور</p>
+  <a class="btn gold" href="#products" id="browseBtn">سامان دیکھیں</a>
+  <a class="btn outline" href="https://wa.me/923317457403" target="_blank" rel="noopener" id="whatsBtn">WhatsApp پر رابطہ</a>
+ </div>
+ <div class="hero-mark">SK ⚡</div>
+</div></section>
+<main>
+<section class="wrap" id="products">
+ <div class="section-head"><div><h2 id="productsTitle">ہمارا سامان</h2><div class="muted" id="productsSub">قیمت اور دستیابی کے لیے WhatsApp پر پوچھیں۔</div></div></div>
+ <div class="grid" id="productGrid">
+  <article class="card"><div class="product-icon">〰️</div><h3 data-ur="الیکٹرک تاریں اور کیبل" data-en="Electrical Wires & Cables">الیکٹرک تاریں اور کیبل</h3><p data-ur="مختلف سائز اور اقسام" data-en="Different sizes and types">مختلف سائز اور اقسام</p><button class="btn" onclick="askProduct('الیکٹرک تاریں اور کیبل','Electrical Wires & Cables')" data-ur="قیمت معلوم کریں" data-en="Ask for price">قیمت معلوم کریں</button></article>
+  <article class="card"><div class="product-icon">🧰</div><h3 data-ur="PVC الیکٹرک پائپ" data-en="PVC Electrical Conduit">PVC الیکٹرک پائپ</h3><p data-ur="پائپ، بینڈ، کپلر اور کلپس" data-en="Pipes, bends, couplers and clips">پائپ، بینڈ، کپلر اور کلپس</p><button class="btn" onclick="askProduct('PVC الیکٹرک پائپ','PVC Electrical Conduit')" data-ur="قیمت معلوم کریں" data-en="Ask for price">قیمت معلوم کریں</button></article>
+  <article class="card"><div class="product-icon">🔌</div><h3 data-ur="سوئچ اور ساکٹ" data-en="Switches & Sockets">سوئچ اور ساکٹ</h3><p data-ur="مختلف ڈیزائن اور اقسام" data-en="Different designs and types">مختلف ڈیزائن اور اقسام</p><button class="btn" onclick="askProduct('سوئچ اور ساکٹ','Switches & Sockets')" data-ur="قیمت معلوم کریں" data-en="Ask for price">قیمت معلوم کریں</button></article>
+  <article class="card"><div class="product-icon">💡</div><h3 data-ur="LED بلب اور لائٹس" data-en="LED Bulbs & Lights">LED بلب اور لائٹس</h3><p data-ur="گھریلو اور کمرشل لائٹنگ" data-en="Home and commercial lighting">گھریلو اور کمرشل لائٹنگ</p><button class="btn" onclick="askProduct('LED بلب اور لائٹس','LED Bulbs & Lights')" data-ur="قیمت معلوم کریں" data-en="Ask for price">قیمت معلوم کریں</button></article>
+  <article class="card"><div class="product-icon">⚡</div><h3 data-ur="MCB، بریکر اور DB" data-en="MCBs, Breakers & DBs">MCB، بریکر اور DB</h3><p data-ur="مختلف ریٹنگز اور سائز" data-en="Different ratings and sizes">مختلف ریٹنگز اور سائز</p><button class="btn" onclick="askProduct('MCB، بریکر اور DB','MCBs, Breakers & DBs')" data-ur="قیمت معلوم کریں" data-en="Ask for price">قیمت معلوم کریں</button></article>
+  <article class="card"><div class="product-icon">🔧</div><h3 data-ur="فٹنگ کا سامان اور لوازمات" data-en="Electrical Fittings & Accessories">فٹنگ کا سامان اور لوازمات</h3><p data-ur="ہولڈر، پلگ، ٹیپ، باکس اور کنیکٹر" data-en="Holders, plugs, tape, boxes and connectors">ہولڈر، پلگ، ٹیپ، باکس اور کنیکٹر</p><button class="btn" onclick="askProduct('فٹنگ کا سامان اور لوازمات','Electrical Fittings & Accessories')" data-ur="قیمت معلوم کریں" data-en="Ask for price">قیمت معلوم کریں</button></article>
+ </div>
+</section>
+<section class="wrap" id="order">
+ <div class="section-head"><div><h2 id="orderTitle">آن لائن آرڈر</h2><div class="muted" id="orderSub">تفصیل بھریں، آرڈر WhatsApp پر بھیجیں۔</div></div></div>
+ <div class="order" style="margin-top:16px">
+  <div class="card">
+   <form onsubmit="sendOrder(event)">
+    <label id="nameLabel" for="customer">آپ کا نام</label><input id="customer" required placeholder="نام لکھیں">
+    <label id="phoneLabel" for="phone">رابطہ نمبر</label><input id="phone" type="tel" placeholder="03xx xxxxxxx">
+    <label id="itemLabel" for="item">سامان / آرڈر کی تفصیل</label><textarea id="item" required placeholder="سامان کا نام اور مقدار لکھیں"></textarea>
+    <label id="addressLabel" for="address">پتہ (اختیاری)</label><input id="address" placeholder="علاقہ یا پتہ">
+    <button class="submit" type="submit" id="sendBtn">WhatsApp پر آرڈر بھیجیں</button>
+   </form>
+  </div>
+  <aside class="info"><h3 id="contactTitle">رابطہ کریں</h3>
+   <p id="contactText">قیمت، دستیابی اور آرڈر کے لیے ہمارے Business WhatsApp پر پیغام بھیجیں۔</p>
+   <p><strong>Business WhatsApp:</strong><br><a href="https://wa.me/923317457403" target="_blank" rel="noopener">+92 331 7457403</a></p>
+   <p><strong>دکان کا پتہ:</strong><br><span id="addressNote">چارسدہ روڈ، عظیم خان پل، پشاور</span></p>
+   <p><a href="https://www.google.com/maps/search/?api=1&query=Charsadda+Road+Azim+Khan+Pull+Peshawar" target="_blank" rel="noopener">📍 Google Maps پر دیکھیں</a></p>
+  </aside>
+ </div>
+</section>
+</main>
+<footer>© <span id="year"></span> SK Saad Khan — <span id="footerText">تمام حقوق محفوظ ہیں</span><br>چارسدہ روڈ، عظیم خان پل، پشاور</footer>
+<script>
+let english=false;
+const wa="923317457403";
+document.getElementById('year').textContent=new Date().getFullYear();
+function toggleLang(){
+ english=!english;
+ document.documentElement.lang=english?'en':'ur';
+ document.documentElement.dir=english?'ltr':'rtl';
+ document.getElementById('langBtn').textContent=english?'اردو':'English';
+ const map={
+ tagline:['سعد خان الیکٹرک — الیکٹرک سامان','Saad Khan Electric — Electrical Supplies'],
+ heroTitle:['آپ کی ہر الیکٹرک ضرورت، ایک ہی جگہ','Your Electrical Needs, All in One Place'],
+ heroText:['گھریلو وائرنگ، لینٹر پائپ، سوئچز، تاریں، بریکرز اور دیگر الیکٹرک سامان۔ چارسدہ روڈ، عظیم خان پل، پشاور','Wiring supplies, conduit pipes, switches, wires, breakers and more. Charsadda Road, Azim Khan Pull, Peshawar'],
+ browseBtn:['سامان دیکھیں','Browse Products'],whatsBtn:['WhatsApp پر رابطہ','Contact on WhatsApp'],
+ productsTitle:['ہمارا سامان','Our Products'],productsSub:['قیمت اور دستیابی کے لیے WhatsApp پر پوچھیں۔','Ask us on WhatsApp for prices and availability.'],
+ orderTitle:['آن لائن آرڈر','Online Order'],orderSub:['تفصیل بھریں، آرڈر WhatsApp پر بھیجیں۔','Fill in the details and send your order via WhatsApp.'],
+ nameLabel:['آپ کا نام','Your Name'],phoneLabel:['رابطہ نمبر','Phone Number'],itemLabel:['سامان / آرڈر کی تفصیل','Product / Order Details'],
+ addressLabel:['پتہ (اختیاری)','Address (optional)'],sendBtn:['WhatsApp پر آرڈر بھیجیں','Send Order on WhatsApp'],
+ contactTitle:['رابطہ کریں','Contact Us'],contactText:['قیمت، دستیابی اور آرڈر کے لیے ہمارے Business WhatsApp پر پیغام بھیجیں۔','Message our Business WhatsApp for prices, availability and orders.'],
+ addressNote:['چارسدہ روڈ، عظیم خان پل، پشاور','Charsadda Road, Azim Khan Pull, Peshawar'],
+ footerText:['تمام حقوق محفوظ ہیں','All rights reserved']
+ };
+ for(const [id,v] of Object.entries(map)) document.getElementById(id).textContent=v[english?1:0];
+ document.querySelectorAll('[data-ur]').forEach(el=>el.textContent=el.dataset[english?'en':'ur']);
+ document.getElementById('customer').placeholder=english?'Enter your name':'نام لکھیں';
+ document.getElementById('phone').placeholder=english?'03xx xxxxxxx':'03xx xxxxxxx';
+ document.getElementById('item').placeholder=english?'Enter product name and quantity':'سامان کا نام اور مقدار لکھیں';
+ document.getElementById('address').placeholder=english?'Area or address':'علاقہ یا پتہ';
+}
+function askProduct(ur,en){
+ const product=english?en:ur;
+ const msg=english?`Hello, I want to ask the price and availability of: ${product}.`:`السلام علیکم، مجھے ${product} کی قیمت اور دستیابی معلوم کرنی ہے۔`;
+ window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`,'_blank');
+}
+function sendOrder(e){
+ e.preventDefault();
+ const n=document.getElementById('customer').value.trim();
+ const p=document.getElementById('phone').value.trim();
+ const i=document.getElementById('item').value.trim();
+ const a=document.getElementById('address').value.trim();
+ const msg=english?
+ `Order for SK Saad Khan\nName: ${n}\nPhone: ${p||'Not provided'}\nOrder: ${i}\nAddress: ${a||'Not provided'}`:
+ `SK Saad Khan کے لیے آرڈر\nنام: ${n}\nرابطہ نمبر: ${p||'نہیں دیا'}\nآرڈر: ${i}\nپتہ: ${a||'نہیں دیا'}`;
+ window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`,'_blank');
+}
+</script>
+</body>
+</html>
