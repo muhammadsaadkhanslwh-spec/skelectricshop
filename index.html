@@ -3,124 +3,117 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SK Electric Store | سعد خان الیکٹرک</title>
+<title>SK Electric Store - Azim Khan Pull, Charsadda Road</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f6f6f6;color:#1a1a1a;line-height:1.6}
 header{background:#111;color:#fff;padding:14px 5%;position:sticky;top:0;z-index:5;border-bottom:4px solid #ffcc00}
 .top{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:10px}.bolt{width:46px;height:46px;border-radius:10px;background:#ffcc00;color:#111;display:grid;place-items:center;font-size:26px}
-.brand h1{font-size:22px;margin:0;color:#ffcc00}.brand small{display:block;color:#ddd;font-size:12px}
+.brand h1{font-size:23px;margin:0;color:#ffcc00}.brand small{display:block;color:#ddd;font-size:13px}
 .catbar{max-width:1120px;margin:16px auto;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap}
 .cat{border:2px solid #111;background:#fff;padding:9px 16px;border-radius:25px;font-weight:bold;cursor:pointer}
-.cat.active{background:#111;color:#ffcc00;border-color:#111}
+.cat.active{background:#111;color:#ffcc00}
 .wrap{max-width:1120px;margin:10px auto 26px;padding:0 16px}.wrap h2{margin:0;font-size:24px;border-right:5px solid #ffcc00;padding-right:10px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 .card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #00000012;border-top:4px solid #ffcc00}
-.card img{width:100%;height:170px;object-fit:cover;display:block;background:#eee}
-.card-body{padding:14px}.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0 0 10px;color:#666;font-size:13px}
-.tag{display:inline-block;background:#fff8d6;padding:2px 8px;border-radius:20px;font-size:12px;font-weight:bold;margin-bottom:6px}
+.card img{width:100%;height:190px;object-fit:cover;display:block;cursor:zoom-in;background:#fff}
+.card-body{padding:14px}.card h3{margin:0 0 4px}.card p{margin:0 0 10px;color:#666;font-size:13px}
+.tag{display:inline-block;background:#fff8d6;padding:2px 8px;border-radius:20px;font-size:12px;font-weight:bold}
 .btn{background:#111;color:#ffcc00;width:100%;text-align:center;border:0;border-radius:10px;padding:11px;font-weight:bold;cursor:pointer}
+.zoom{position:fixed;inset:0;background:#000000e6;display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+.zoom.open{display:flex}.zoom img{max-width:100%;max-height:82vh;object-fit:contain}
+.close{position:absolute;top:12px;left:16px;background:#ffcc00;border:0;padding:10px 14px;border-radius:50%;font-weight:bold;font-size:18px;cursor:pointer}
 .hero{max-width:1120px;margin:18px auto;padding:0 16px}.hero-box{background:#111;color:#fff;border-radius:18px;overflow:hidden;border:2px solid #ffcc00}
-.hero-box img{width:100%;height:240px;object-fit:cover;display:block}.hero-text{padding:20px}
+.hero-box img{width:100%;height:260px;object-fit:cover;display:block}.hero-text{padding:20px}
 .hero-text h2{font-size:27px;margin:0 0 8px}.hero-text h2 span{color:#ffcc00}.hero-text p{color:#ddd;margin:0 0 14px}
 .gold{background:#ffcc00;color:#111;padding:11px 16px;border-radius:10px;font-weight:bold;text-decoration:none;display:inline-block}
 .order{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label{display:block;font-weight:bold;margin:10px 0 5px}input,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px;font:inherit}
-textarea{min-height:90px}.submit{background:#111;color:#ffcc00;width:100%;margin-top:12px;font-size:16px;border:2px solid #ffcc00;padding:12px;border-radius:10px;font-weight:bold}
+label{display:block;font-weight:bold;margin:10px 0 5px}input,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px}
+.submit{background:#111;color:#ffcc00;width:100%;margin-top:12px;padding:12px;border-radius:10px;font-weight:bold;border:2px solid #ffcc00}
 .info{background:#111;color:#fff;border-radius:16px;padding:20px;border:2px solid #ffcc00}.info h3{color:#ffcc00;margin-top:0}.info a{color:#ffcc00}
-footer{margin-top:30px;background:#111;color:#ddd;padding:22px;text-align:center;font-size:13px;border-top:4px solid #ffcc00}
+footer{margin-top:30px;background:#111;color:#ddd;padding:22px;text-align:center;border-top:4px solid #ffcc00}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.order{grid-template-columns:1fr}}
 @media(max-width:440px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="top"><div class="brand"><div class="bolt">⚡</div><div><h1>SK Electric Store</h1><small>سعد خان الیکٹرک - چارسدہ روڈ، پشاور</small></div></div></div></header>
+<header><div class="top"><div class="brand"><div class="bolt">⚡</div><div><h1>SK Electric Store</h1><small>Azim Khan Pull, Charsadda Road</small></div></div></div></header>
 <section class="hero"><div class="hero-box">
-<img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1200&q=80" alt="Store">
-<div class="hero-text"><h2>پوری دکان، <span>ایک ہی جگہ</span></h2><p>نیچے کیٹیگری دبائیں - تار، کٹ، لائٹ، پنکھا، پائپ - ہر چیز الگ الگ کھل جائے گی۔</p><a class="gold" href="#products">سامان دیکھیں</a></div>
+<img src="IMG-20261215-WA0036.jpg" alt="SK Electric Store">
+<div class="hero-text"><h2>پوری دکان، <span>ایک ہی جگہ</span></h2><p>کسی بھی سامان کی تصویر پر دبائیں، وہ بڑی ہو جائے گی۔ انگلی سے زوم کر کے دیکھیں۔</p><a class="gold" href="#products">سامان دیکھیں</a></div>
 </div></section>
 <div class="catbar" id="products">
 <button class="cat active" onclick="filterCat('all',this)">سب کچھ</button>
 <button class="cat" onclick="filterCat('wire',this)">تار</button>
 <button class="cat" onclick="filterCat('kit',this)">کٹ - DB Box</button>
+<button class="cat" onclick="filterCat('breaker',this)">بریکری MCCB RCCB</button>
 <button class="cat" onclick="filterCat('light',this)">لائٹ</button>
 <button class="cat" onclick="filterCat('fan',this)">پنکھا</button>
 <button class="cat" onclick="filterCat('pipe',this)">پائپ</button>
 <button class="cat" onclick="filterCat('socket',this)">ساکٹ سوئچ</button>
 </div>
-<main><section class="wrap"><h2 id="catTitle">سب سامان</h2><div class="grid" id="grid"></div></section>
+<main><section class="wrap"><h2 id="catTitle">سب سامان - اصلی تصویریں</h2><div class="grid" id="grid"></div></section>
 <section class="wrap"><h2>آن لائن آرڈر</h2><div class="order" style="margin-top:14px">
 <div class="card"><div class="card-body"><form onsubmit="sendOrder(event)">
 <label>آپ کا نام</label><input id="customer" required placeholder="نام لکھیں">
 <label>رابطہ نمبر</label><input id="phone" placeholder="03xx xxxxxxx">
 <label>آرڈر کی تفصیل</label><textarea id="item" required placeholder="جو چیز چاہیے وہ لکھیں"></textarea>
 <button class="submit" type="submit">WhatsApp پر آرڈر بھیجیں</button></form></div></div>
-<aside class="info"><h3>رابطہ کریں</h3><p>Business WhatsApp:<br><a href="https://wa.me/923317457403">+92 331 7457403</a></p><p><strong>دکان:</strong><br>چارسدہ روڈ، عظیم خان پل، پشاور</p><p><a href="https://www.google.com/maps/search/?api=1&query=Charsadda+Road+Azim+Khan+Pull+Peshawar" target="_blank">📍 Google Maps</a></p></aside>
+<aside class="info"><h3>رابطہ کریں</h3><p>Business WhatsApp:<br><a href="https://wa.me/923317457403">+92 331 7457403</a></p><p><strong>دکان:</strong><br>SK Electric Store<br>Azim Khan Pull, Charsadda Road</p><p><a href="https://www.google.com/maps/search/?api=1&query=Azim+Khan+Pull+Charsadda+Road" target="_blank">📍 Google Maps</a></p></aside>
 </div></section></main>
-<footer>© <span id="year"></span> SK Electric Store — چارسدہ روڈ، عظیم خان پل، پشاور</footer>
+<div class="zoom" id="zoomBox"><button class="close" onclick="closeZoom()">✕</button><div><img id="zoomImg" src=""><p id="zoomName" style="color:#ffcc00;font-weight:bold;text-align:center"></p><p style="color:#fff;text-align:center;font-size:13px">انگلی سے زوم کریں، گھما کر دیکھیں</p></div></div>
+<footer>© SK Electric Store — Azim Khan Pull, Charsadda Road<br>WhatsApp: +92 331 7457403</footer>
 <script>
 const wa="923317457403";
-document.getElementById('year').textContent=new Date().getFullYear();
-const WIRE="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&q=80";
-const WIRE2="https://www.letsrecycle.com/wp-content/uploads/2025/07/Copper-wires-Shutterstock-1024x684.jpg";
-const SOLAR="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80";
-const DB="https://d91ztqmtx7u1k.cloudfront.net/ClientContent/Images/ExtraLarge/20260630055204-77ceb4d1-b355-46ee-bdea-e838a639dc9c.webp";
-const DB2="https://theroots.in/pub/media/catalog/product/cache/cf3f2243ef4940fd5c66f2ff035145ac/1/2/12_way_without_cable_end_box_tp_n_prewired_db.png";
-const LED="https://image.madeinchina.com/2f0j00oimcWLJEAuqP/600X600mm-40W-LED-Panel-Light.webp";
-const BULB="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&q=80";
-const FAN="https://www.pakfansofficial.com/public/resources/img/og/classic_super.jpg";
-const PIPE="https://content.jdmagicbox.com/quickquotes/images_main/pvc-electric-conduit-pipes-2032800187-ws60i5mf.jpg?impolicy=queryparam&im=Resize=(360,360),aspect=fit";
-const SOCK="https://rapidz.ae/wp-content/uploads/2026/04/white_0005_Layer-33-scaled-1-640x640.jpg";
+const BOARD="IMG-20261215-WA0036.jpg";
+const COIL="IMG-20261215-WA0037.jpg";
+const FITTING="IMG-20261215-WA0038.jpg";
+const LANTER="IMG-20261215-WA0039.jpg";
+const LED="IMG-20261215-WA0040.jpg";
+const WIRE="IMG-20261215-WA0041.jpg";
+const EXT="IMG-20261215-WA0042.jpg";
+const FAN="IMG-20261215-WA0043.jpg";
+const DB="IMG-20261215-WA0044.jpg";
 const products=[
-{cat:'wire',name:'تار 3/29',desc:'گھر کی وائرنگ کے لیے',img:WIRE2},
-{cat:'wire',name:'تار 7/29',desc:'گھر اور بلڈنگ کے لیے',img:WIRE2},
-{cat:'wire',name:'تار 6mm',desc:'بھاری لوڈ کے لیے',img:WIRE},
-{cat:'wire',name:'تار 8mm',desc:'مین لائن کے لیے',img:WIRE},
-{cat:'wire',name:'تار 9mm',desc:'مین اور ہیوی لوڈ',img:WIRE},
-{cat:'wire',name:'تار 10mm',desc:'مین لائن، سب سے موٹا',img:WIRE},
-{cat:'wire',name:'سولر والا تار - DC',desc:'سولر پینل سے انورٹر تک',img:SOLAR},
-{cat:'kit',name:'کٹ 2+2',desc:'چھوٹی کٹ 2+2',img:DB},
-{cat:'kit',name:'کٹ 4 Way',desc:'گھر کے لیے 4 Way',img:DB},
-{cat:'kit',name:'کٹ 8+2',desc:'درمیانی کٹ 8+2',img:DB2},
-{cat:'kit',name:'کٹ 12 Way',desc:'بلڈنگ کے لیے 12 Way',img:DB2},
-{cat:'kit',name:'Smart DB Box',desc:'سمارٹ ڈی بی باکس',img:DB},
-{cat:'kit',name:'MCB بریکر',desc:'سنگل اور ڈبل پول',img:DB2},
-{cat:'light',name:'LED بلب',desc:'گھر کے لیے LED بلب',img:BULB},
-{cat:'light',name:'LED پینل لائٹ',desc:'سیلنگ پینل لائٹ',img:LED},
-{cat:'light',name:'سیلنگ لائٹ',desc:'سیلنگ میں لگنے والی',img:LED},
-{cat:'light',name:'AC DC لائٹ',desc:'بجلی اور بیٹری دونوں پر',img:BULB},
-{cat:'light',name:'سولر لائٹ',desc:'سولر پر چلنے والی',img:SOLAR},
-{cat:'light',name:'LCD لائٹ',desc:'ڈیکوریشن LCD لائٹ',img:LED},
-{cat:'fan',name:'سیلنگ پنکھا',desc:'56 انچ، تیز ہوا',img:FAN},
-{cat:'fan',name:'براکٹ پنکھا',desc:'دیوار والا پنکھا',img:FAN},
-{cat:'fan',name:'ایگزاسٹ پنکھا',desc:'کچن اور باتھ روم کے لیے',img:FAN},
-{cat:'pipe',name:'لینٹر والا پائپ PVC',desc:'لینٹر سے پہلے والا',img:PIPE},
-{cat:'pipe',name:'PVC پائپ بینڈ',desc:'پائپ کا بینڈ',img:PIPE},
-{cat:'pipe',name:'PVC کپلر اور کلپ',desc:'جوڑ اور کلپ',img:PIPE},
-{cat:'socket',name:'ساکٹ',desc:'سنگل اور ڈبل ساکٹ',img:SOCK},
-{cat:'socket',name:'سوئچ',desc:'ون وے اور ٹو وے',img:SOCK},
-{cat:'socket',name:'ہولڈر اور پلگ',desc:'بلب ہولڈر، پلگ',img:SOCK},
+{cat:'socket',name:'سوئچ بورڈ - مکمل',desc:'ڈیمر، ساکٹ، بریکر والا بورڈ',img:BOARD},
+{cat:'socket',name:'ساکٹ اور سوئچ',desc:'اسی بورڈ والا ساکٹ',img:BOARD},
+{cat:'socket',name:'ایکسٹینشن بورڈ',desc:'لمبی تار والا ایکسٹینشن',img:EXT},
+{cat:'pipe',name:'گول پائپ - کوائل',desc:'لچکدار پائپ',img:COIL},
+{cat:'pipe',name:'لینٹر والا پائپ',desc:'لینٹر سے پہلے والا',img:LANTER},
+{cat:'pipe',name:'PVC فٹنگ',desc:'بینڈ، کپلر، باکس، کلپ',img:FITTING},
+{cat:'light',name:'LED بلب - اصلی',desc:'دکان والا LED بلب',img:LED},
+{cat:'light',name:'LED پینل لائٹ',desc:'سیلنگ پینل',img:LED},
+{cat:'light',name:'سیلنگ لائٹ',desc:'سیلنگ والی لائٹ',img:LED},
+{cat:'light',name:'AC DC لائٹ',desc:'بجلی + بیٹری والی',img:LED},
+{cat:'light',name:'سولر لائٹ',desc:'سولر والی',img:LED},
+{cat:'light',name:'LCD لائٹ',desc:'ڈیکوریشن',img:LED},
+{cat:'wire',name:'تار 3/29',desc:'گھر کی وائرنگ',img:WIRE},
+{cat:'wire',name:'تار 7/29',desc:'گھر اور بلڈنگ',img:WIRE},
+{cat:'wire',name:'تار 6mm',desc:'بھاری لوڈ',img:WIRE},
+{cat:'wire',name:'تار 8mm',desc:'مین لائن',img:WIRE},
+{cat:'wire',name:'تار 9mm',desc:'مین ہیوی',img:WIRE},
+{cat:'wire',name:'تار 10mm',desc:'مین سب سے موٹا',img:WIRE},
+{cat:'wire',name:'سولر والا تار DC',desc:'سولر پینل سے انورٹر تک',img:WIRE},
+{cat:'fan',name:'سیلنگ پنکھا',desc:'56 انچ',img:FAN},
+{cat:'fan',name:'براکٹ پنکھا',desc:'دیوار والا',img:FAN},
+{cat:'fan',name:'ایگزاسٹ پنکھا',desc:'کچن کے لیے',img:FAN},
+{cat:'kit',name:'کٹ 2+2',desc:'چھوٹی کٹ',img:DB},
+{cat:'kit',name:'کٹ 4 Way',desc:'گھر کے لیے',img:DB},
+{cat:'kit',name:'کٹ 8+2',desc:'درمیانی کٹ',img:DB},
+{cat:'kit',name:'کٹ 12 Way',desc:'بلڈنگ کے لیے',img:DB},
+{cat:'kit',name:'Smart DB Box',desc:'سمارٹ ڈی بی',img:DB},
+{cat:'breaker',name:'MCCB بریکر',desc:'بڑا مین بریکر',img:DB},
+{cat:'breaker',name:'RCCB بریکر',desc:'کرنٹ سے بچانے والا',img:DB},
+{cat:'breaker',name:'MCB بریکر',desc:'سنگل / ڈبل پول',img:DB},
+{cat:'breaker',name:'Two Pole بریکر',desc:'2 پول والا',img:DB},
 ];
-function render(cat){
- const g=document.getElementById('grid');g.innerHTML='';
- const list=cat==='all'?products:products.filter(p=>p.cat===cat);
- list.forEach(p=>{
-  const d=document.createElement('article');d.className='card';
-  d.innerHTML=`<img src="${p.img}" alt="${p.name}"><div class="card-body"><span class="tag">${p.name}</span><h3>${p.name}</h3><p>${p.desc}</p><button class="btn" onclick="ask('${p.name}')">یہ والا چاہیے - WhatsApp کریں</button></div>`;
-  g.appendChild(d);
- });
-}
-function filterCat(cat,btn){
- document.querySelectorAll('.cat').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
- const titles={all:'سب سامان',wire:'تار - سب اقسام',kit:'کٹ - DB Box سب اقسام',light:'لائٹ - سب اقسام',fan:'پنکھا - سب اقسام',pipe:'پائپ - سب اقسام',socket:'ساکٹ سوئچ'};
- document.getElementById('catTitle').textContent=titles[cat];render(cat);
-}
-function ask(name){
- const msg=`السلام علیکم، مجھے یہ والا سامان چاہیے:\n${name}\nبراہ کرم اس کی تصویر اور دستیابی بتائیں۔`;
- window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`,'_blank');
-}
+function render(cat){const g=document.getElementById('grid');g.innerHTML='';const list=cat==='all'?products:products.filter(p=>p.cat===cat);list.forEach(p=>{const d=document.createElement('article');d.className='card';d.innerHTML=`<img src="${p.img}" onclick="openZoom('${p.img}','${p.name}')" alt="${p.name}"><div class="card-body"><span class="tag">${p.name}</span><h3>${p.name}</h3><p>${p.desc} - تصویر پر دبائیں زوم کے لیے</p><button class="btn" onclick="ask('${p.name}')">یہ والا چاہیے - WhatsApp کریں</button></div>`;g.appendChild(d);});}
+function filterCat(cat,btn){document.querySelectorAll('.cat').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const t={all:'سب سامان - اصلی تصویریں',wire:'تار',kit:'کٹ - DB Box',breaker:'بریکری MCCB RCCB',light:'لائٹ',fan:'پنکھا',pipe:'پائپ',socket:'ساکٹ سوئچ'};document.getElementById('catTitle').textContent=t[cat];render(cat);}
+function openZoom(src,name){document.getElementById('zoomImg').src=src;document.getElementById('zoomName').textContent=name;document.getElementById('zoomBox').classList.add('open');}
+function closeZoom(){document.getElementById('zoomBox').classList.remove('open');}
+function ask(name){window.open(`https://wa.me/${wa}?text=${encodeURIComponent('السلام علیکم، مجھے یہ والا سامان چاہیے:\n'+name+'\nبراہ کرم اس کی تصویر بتائیں۔')}`,'_blank');}
 function sendOrder(e){e.preventDefault();const n=document.getElementById('customer').value;const p=document.getElementById('phone').value;const i=document.getElementById('item').value;window.open(`https://wa.me/${wa}?text=${encodeURIComponent('SK Electric Store Order\nنام: '+n+'\nنمبر: '+p+'\nآرڈر: '+i)}`,'_blank');}
 render('all');
 </script>
 </body>
-</html>
+ </html>
