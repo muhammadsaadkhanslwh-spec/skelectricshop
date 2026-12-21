@@ -46,9 +46,9 @@ footer{text-align:center;padding:20px;background:#111;color:#aaa;border-top:4px 
 </div>
 <h2 id="t">سب سامان - نیا ڈیزائن</h2><div class="grid" id="grid"></div>
 <h2>آن لائن آرڈر</h2><div class="order"><div class="white"><form onsubmit="ord(event)"><label>آپ کا نام</label><input id="n" required placeholder="نام"><label>نمبر</label><input id="p" placeholder="03xx"><label>آرڈر</label><textarea id="it" required placeholder="جو چاہیے لکھیں"></textarea><button class="btn" style="margin-top:10px">WhatsApp پر بھیجیں</button></form></div>
-<aside class="info"><h3 style="color:#ffcc00">رابطہ</h3><p>WhatsApp: <a href="https://wa.me/923317457403">+92 331 7457403</a></p><p>Skelectric<br>Azim Khan Pull, Charsadda Road</p><p><a href="https://www.google.com/maps/search/?api=1&query=Azim+Khan+Pull+Charsadda+Road">📍 Maps</a></p></aside></div></div>
+<aside class="info"><h3 style="color:#ffcc00">رابطہ</h3><p>WhatsApp: <a href="https://wa.me/923317457403">+92 331 7457403</a></p><p>Easypaisa: <b style="color:#ffcc00">03165409919</b><br>نام: Muhammad Saad</p><p>Skelectric<br>Azim Khan Pull, Charsadda Road</p><p><b style="color:#ffcc00">دکان کا ٹائم:</b><br>صبح 9 بجے سے شام 7 بجے تک<br>جمعہ کو نماز کے بعد کھلتی ہے<br>ہر نماز کے لیے 15 منٹ دکان بند ہوگی</p><p><a href="https://www.google.com/maps/search/?api=1&query=Azim+Khan+Pull+Charsadda+Road">📍 Maps</a></p></aside></div></div>
 <div class="zoom" id="zoomBox"><button class="close" onclick="closeZoom()">✕</button><div><img id="zoomImg" src=""><p id="zoomName" style="color:#ffcc00;font-weight:bold;text-align:center"></p></div></div>
-<footer>© Skelectric — Azim Khan Pull, Charsadda Road — WhatsApp +92 331 7457403</footer>
+<footer>© Skelectric — Azim Khan Pull, Charsadda Road — WhatsApp +92 331 7457403 — Easypaisa 03165409919 (Muhammad Saad)<br>صبح 9 سے شام 7 بجے تک — جمعہ نماز کے بعد — ہر نماز 15 منٹ بند</footer>
 <script>
 const wa="923317457403";
 const P=[
@@ -67,34 +67,4 @@ const P=[
 {cat:'light',img:'lcd.jpg',name:'LCD لائٹ',d:'رنگ والی LCD'},
 {cat:'socket',img:'board-kit.jpg',name:'سوئچ بورڈ کٹ والا',d:'2 سیدھے سوراخ والا - کٹ والا'},
 {cat:'socket',img:'extension.jpg',name:'ایکسٹینشن بورڈ',d:'لمبی تار والا'},
-{cat:'pipe',img:'pipe.jpg',name:'گول پائپ - لچکدار',d:'لچکدار پائپ'},
-{cat:'pipe',img:'straight.jpg',name:'سیدھا پائپ - کالا',d:'کالا سیدھا پائپ'},
-{cat:'pipe',img:'lanter.jpg',name:'لینٹر والا پائپ',d:'لینٹر سے پہلے والا'},
-{cat:'pipe',img:'fitting.jpg',name:'PVC فٹنگ',d:'بینڈ، کپلر، باکس، کلپ'},
-{cat:'breaker',img:'mccb-black.jpg',name:'MCCB بریکر - کالا',d:'بڑا مین بریکر - کالا'},
-{cat:'breaker',img:'rccb-blue.jpg',name:'RCCB بریکر - نیلا',d:'کرنٹ سے بچانے والا - سفید نیلا'},
-{cat:'breaker',img:'mccb-black.jpg',name:'MCB بریکر',d:'سنگل / ڈبل پول'},
-{cat:'breaker',img:'twopole-red.jpg',name:'Two Pole بریکر - سرخ',d:'2 پول والا - سرخ'},
-{cat:'wire',img:'solar.jpg',name:'سولر والا تار DC',d:'سولر پینل سے انورٹر تک'},
-{cat:'wire',img:'wire729.jpg',name:'تار 3/29',d:'گھر کی وائرنگ - سرخ + کالا'},
-{cat:'wire',img:'wire729.jpg',name:'تار 7/29',d:'گھر اور بلڈنگ - سرخ + کالا'},
-{cat:'wire',img:'wire9.jpg',name:'تار 7mm',d:'7mm - بھاری لوڈ'},
-{cat:'wire',img:'wire9.jpg',name:'تار 6mm',d:'6mm - بھاری لوڈ'},
-{cat:'wire',img:'wire9.jpg',name:'تار 8mm',d:'8mm - مین لائن'},
-{cat:'wire',img:'wire9.jpg',name:'تار 9mm',d:'9mm - مین ہیوی'},
-{cat:'wire',img:'wire9.jpg',name:'تار 10mm',d:'10mm - سب سے موٹا'},
-{cat:'fan',img:'fan-brown.jpg',name:'سیلنگ پنکھا - بھورا',d:'56 انچ - بھورا'},
-{cat:'fan',img:'fan-white.jpg',name:'سیلنگ پنکھا - سفید',d:'56 انچ - سفید'},
-{cat:'fan',img:'bracket-black.jpg',name:'براکٹ پنکھا - کالا',d:'دیوار والا - کالا'},
-{cat:'fan',img:'fan-brown.jpg',name:'ایگزاسٹ پنکھا',d:'کچن کے لیے'},
-];
-function render(c){const g=document.getElementById('grid');g.innerHTML='';(c==='all'?P:P.filter(x=>x.cat===c)).forEach(p=>{let d=document.createElement('div');d.className='card';d.innerHTML=`<img src="${p.img}" onclick="openZoom('${p.img}','${p.name}')" alt="${p.name}"><div class="card-body"><span class="tag">${p.name}</span><h3>${p.name}</h3><p>${p.d}</p><button class="btn" onclick="ask('${p.name}')">یہ والا چاہیے - WhatsApp کریں</button></div>`;g.appendChild(d)})}
-function f(c,b){document.querySelectorAll('.cat').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('t').textContent={all:'سب سامان - نیا ڈیزائن',wire:'تار',kit:'کٹ - DB Box',meter:'میٹر',breaker:'بریکری MCCB RCCB',light:'لائٹ',fan:'پنکھا',pipe:'پائپ',socket:'ساکٹ سوئچ'}[c];render(c)}
-function openZoom(s,n){document.getElementById('zoomImg').src=s;document.getElementById('zoomName').textContent=n;document.getElementById('zoomBox').classList.add('open')}
-function closeZoom(){document.getElementById('zoomBox').classList.remove('open')}
-function ask(n){window.open(`https://wa.me/${wa}?text=${encodeURIComponent('السلام علیکم، مجھے یہ چاہیے: '+n)}`,'_blank')}
-function ord(e){e.preventDefault();window.open(`https://wa.me/${wa}?text=${encodeURIComponent('Skelectric Order\nنام: '+document.getElementById('n').value+'\nنمبر: '+document.getElementById('p').value+'\nآرڈر: '+document.getElementById('it').value)}`,'_blank')}
-render('all');
-</script>
-</body>
-</html>
+{cat:'pipe',img:'pipe.jpg',name:'گول پائپ - لچکدار',d:'لچک
