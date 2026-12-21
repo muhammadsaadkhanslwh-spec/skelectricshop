@@ -2,7 +2,7 @@
 <html lang="ur" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SK Electric Store - Azim Khan Pull, Charsadda Road</title>
+<title>Skelectric - Azim Khan Pull, Charsadda Road</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial;background:#f6f6f6}
 header{background:#000;color:#fff;padding:14px 5%;border-bottom:5px solid #ffcc00;position:sticky;top:0;z-index:5}
@@ -32,7 +32,7 @@ footer{text-align:center;padding:20px;background:#111;color:#aaa;border-top:4px 
 </style>
 </head>
 <body>
-<header><div class="top"><div class="bolt">⚡</div><div><h1>SK Electric Store</h1><small>Azim Khan Pull, Charsadda Road</small></div></div></header>
+<header><div class="top"><div class="bolt">⚡</div><div><h1>Skelectric</h1><small>Azim Khan Pull, Charsadda Road</small></div></div></header>
 <div class="wrap"><div class="catbar">
 <button class="cat active" onclick="f('all',this)">سب کچھ</button>
 <button class="cat" onclick="f('wire',this)">تار</button>
@@ -46,9 +46,9 @@ footer{text-align:center;padding:20px;background:#111;color:#aaa;border-top:4px 
 </div>
 <h2 id="t">سب سامان - نیا ڈیزائن</h2><div class="grid" id="grid"></div>
 <h2>آن لائن آرڈر</h2><div class="order"><div class="white"><form onsubmit="ord(event)"><label>آپ کا نام</label><input id="n" required placeholder="نام"><label>نمبر</label><input id="p" placeholder="03xx"><label>آرڈر</label><textarea id="it" required placeholder="جو چاہیے لکھیں"></textarea><button class="btn" style="margin-top:10px">WhatsApp پر بھیجیں</button></form></div>
-<aside class="info"><h3 style="color:#ffcc00">رابطہ</h3><p>WhatsApp: <a href="https://wa.me/923317457403">+92 331 7457403</a></p><p>SK Electric Store<br>Azim Khan Pull, Charsadda Road</p><p><a href="https://www.google.com/maps/search/?api=1&query=Azim+Khan+Pull+Charsadda+Road">📍 Maps</a></p></aside></div></div>
+<aside class="info"><h3 style="color:#ffcc00">رابطہ</h3><p>WhatsApp: <a href="https://wa.me/923317457403">+92 331 7457403</a></p><p>Skelectric<br>Azim Khan Pull, Charsadda Road</p><p><a href="https://www.google.com/maps/search/?api=1&query=Azim+Khan+Pull+Charsadda+Road">📍 Maps</a></p></aside></div></div>
 <div class="zoom" id="zoomBox"><button class="close" onclick="closeZoom()">✕</button><div><img id="zoomImg" src=""><p id="zoomName" style="color:#ffcc00;font-weight:bold;text-align:center"></p></div></div>
-<footer>© SK Electric Store — Azim Khan Pull, Charsadda Road — WhatsApp +92 331 7457403</footer>
+<footer>© Skelectric — Azim Khan Pull, Charsadda Road — WhatsApp +92 331 7457403</footer>
 <script>
 const wa="923317457403";
 const P=[
@@ -93,7 +93,7 @@ function f(c,b){document.querySelectorAll('.cat').forEach(x=>x.classList.remove(
 function openZoom(s,n){document.getElementById('zoomImg').src=s;document.getElementById('zoomName').textContent=n;document.getElementById('zoomBox').classList.add('open')}
 function closeZoom(){document.getElementById('zoomBox').classList.remove('open')}
 function ask(n){window.open(`https://wa.me/${wa}?text=${encodeURIComponent('السلام علیکم، مجھے یہ چاہیے: '+n)}`,'_blank')}
-function ord(e){e.preventDefault();window.open(`https://wa.me/${wa}?text=${encodeURIComponent('SK Order\nنام: '+document.getElementById('n').value+'\nنمبر: '+document.getElementById('p').value+'\nآرڈر: '+document.getElementById('it').value)}`,'_blank')}
+function ord(e){e.preventDefault();window.open(`https://wa.me/${wa}?text=${encodeURIComponent('Skelectric Order\nنام: '+document.getElementById('n').value+'\nنمبر: '+document.getElementById('p').value+'\nآرڈر: '+document.getElementById('it').value)}`,'_blank')}
 render('all');
 </script>
 </body>
